@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edeafa">
+  <meta name="description" content="A little birthday celebration for Sheyne, with love from J.">
+  <title>For Sheyne, from J. — Happy Birthday</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="wordmark" href="#home" aria-label="Birthday home">a little celebration<span>✳</span></a>
+    <span class="header-note">MADE JUST FOR YOU, BY J.</span>
+    <button class="sound-button" id="celebrate" type="button"><span aria-hidden="true">✦</span> Birthday mode</button>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="birthday-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> TODAY, THE SPOTLIGHT IS YOURS</p>
+        <h1 id="birthday-title">Happy<br>birthday,<br><span class="name">Sheyne<span class="name-dot">.</span></span></h1>
+        <p class="hero-description">Some days deserve a little extra magic.<br>This one is all about you.</p>
+        <button class="letter-button" id="open-letter" type="button"><span aria-hidden="true">✉</span> A little letter for you <span class="button-seal" aria-hidden="true">J.</span></button>
+        <p class="handwritten hero-footnote">a few words, a whole lot of heart.</p>
+      </div>
+
+      <div class="photo-scene">
+        <span class="orbit orbit-one" aria-hidden="true"></span>
+        <span class="orbit orbit-two" aria-hidden="true"></span>
+        <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+        <span class="handwritten photo-aside">the birthday boy</span>
+        <svg class="sketch-arrow" viewBox="0 0 100 90" fill="none" aria-hidden="true"><path d="M5 7C80-5 94 33 54 74m-1-22-1 26 26-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <figure class="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="photo-window" id="photo-window">
+            <!-- To include a permanent photo, put sheyne.jpg beside index.html. -->
+            <img id="portrait" src="sheyne.jpg" alt="Sheyne, the birthday boy" hidden>
+            <label class="photo-placeholder" id="photo-placeholder" for="photo-input">
+              <svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="22" y="27" width="76" height="68" rx="8" stroke="currentColor" stroke-width="2"/><circle cx="49" cy="48" r="8" stroke="currentColor" stroke-width="2"/><path d="m23 83 22-20 18 16 15-12 20 18M96 12v18m-9-9h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Your favorite photo<br>of Sheyne goes here.</span>
+              <span class="upload-hint">CLICK TO ADD HIS PHOTO</span>
+            </label>
+            <button class="change-photo" id="change-photo" type="button" hidden>Change photo</button>
+          </div>
+          <figcaption><span>the main character, always.</span><span class="photo-heart" aria-hidden="true">♡</span></figcaption>
+        </figure>
+        <input type="file" id="photo-input" accept="image/*" class="visually-hidden">
+        <p class="photo-status" id="photo-status" role="status"></p>
+        <div class="birthday-sticker" aria-label="One of a kind, that's you"><span>ONE OF</span><strong>a kind</strong><span>THAT’S YOU!</span></div>
+        <span class="tiny-star" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="A little older, a little wiser, just as unforgettable"><div><span>A LITTLE OLDER</span><b>✳</b><span>A LITTLE WISER</span><b>✳</b><span>JUST AS UNFORGETTABLE</span><b>✳</b><span>HERE’S TO YOU</span><b>✳</b></div></div>
+
+    <section class="wishes" aria-labelledby="wishes-title">
+      <div class="wish-intro"><p class="eyebrow">A NEW CHAPTER, JUST FOR YOU</p><h2 id="wishes-title">May this year<br>be <em>your kind</em> of good.</h2><p>No big speech. Just three little wishes<br>for your next trip around the sun.</p></div>
+      <div class="wish-notes">
+        <article class="wish-note note-peach"><span class="note-icon" aria-hidden="true">☀</span><h3>More little joys.</h3><p>The kind of days that make you pause and think, “I’m happy to be here.”</p></article>
+        <article class="wish-note note-lilac"><span class="note-icon" aria-hidden="true">✧</span><h3>Room to dream.</h3><p>New doors, brave beginnings, and the courage to go after what matters to you.</p></article>
+        <article class="wish-note note-yellow"><span class="note-icon" aria-hidden="true">♡</span><h3>Love, always.</h3><p>Good people beside you, real laughter, and a thousand reasons to feel loved.</p></article>
+      </div>
+    </section>
+    <footer><p>A little corner of the internet, just for you.</p><a href="#home" class="footer-signature">With love, <span>J.</span> ♡</a></footer>
+  </main>
+
+  <dialog id="letter-dialog" aria-labelledby="letter-title">
+    <button class="close-letter" id="close-letter" aria-label="Close letter" type="button">×</button>
+    <article class="letter-paper">
+      <p class="eyebrow">A LITTLE SUNSHINE, FROM J.</p>
+      <span class="letter-star" aria-hidden="true">✳</span>
+      <h2 id="letter-title">Hiiii youuu!</h2>
+      <p>Just popping in to send you a little sunshine because why not? Hahaha. I hope you’re having a really beautiful day and that everything is going your way. Don’t forget to smile, eat properly, take little breaks, and enjoy life even when things get a little hectic. I hope you always have a reason to laugh, something exciting to look forward to, and people around you who make life feel a little lighter.</p>
+      <p>I wish I could be there to bother you with my random stories, make you laugh over the silliest things, steal a few hugs, and probably annoy you until you tell me to behave. Hahaha! I guess for now, you’ll just have to imagine me doing all that.</p>
+      <p>But seriously, I hope life gives you so many beautiful moments. I hope you achieve everything you’ve been working for, experience things that make your heart happy, and never lose that smile of yours. You deserve good days, unexpected blessings, exciting adventures, and all the little things that make life worth enjoying.</p>
+      <p>And if you ever have one of those tiring days, I hope you remember there’s someone who would love to make you smile, listen to your stories, and remind you not to take life too seriously sometimes.</p>
+      <p>Sending you the biggest hug, a thousand kisses, and a little reminder that you’re pretty special to me.</p>
+      <p class="letter-ending">Now go have an amazing day, handsome! Don’t miss me too much, okay? Although I wouldn’t mind if you did. Hahaha! ❤️😘</p>
+      <p class="letter-signature">With love,<br><span>J.</span></p>
+    </article>
+  </dialog>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
